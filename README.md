@@ -2,9 +2,28 @@
 
 Kleines To-do-Fenster für den Mac. Läuft ab **macOS 13.0** auf Apple Silicon und Intel.
 
-**[Neueste Version herunterladen](https://github.com/NCodec/orbido-releases/releases/latest)** (die Datei mit der Endung `.dmg`)
+**[Orbido.dmg herunterladen](https://github.com/NCodec/orbido-releases/releases/latest/download/Orbido.dmg)** (immer die neueste Version)
 
-## Installieren
+## Schnellste Installation: ein Befehl
+
+Im Terminal (Programme → Dienstprogramme → Terminal) einfügen:
+
+```
+curl -fsSL https://raw.githubusercontent.com/NCodec/orbido-releases/main/install.sh | sh
+```
+
+Das lädt die neueste Version, prüft die Prüfsumme und kopiert Orbido nach „Programme“. Gestartet wird nichts; der erste Start geht wie unten beschrieben. Eine vorhandene Version wird nur nach Rückfrage ersetzt (`sh -s -- --ersetzen` überspringt die Frage).
+
+## Mit Claude Code installieren lassen
+
+Das geht nur mit einer Claude-Code-Session, die **direkt auf deinem Mac** läuft (Claude-Desktop-App oder Terminal). Cloud-Sessions können Orbido nicht installieren, weil sie keinen Zugriff auf deinen Mac haben. Gib der Session diesen Auftrag:
+
+```
+Installiere die Mac-App Orbido. Lies zuerst https://raw.githubusercontent.com/NCodec/orbido-releases/main/install.sh und fasse in zwei Sätzen zusammen, was das Skript tut. Führe es nach meinem OK aus (curl -fsSL <URL> | sh -s -- --ersetzen, falls schon eine Version installiert ist und ich dem Ersetzen zugestimmt habe). Starte Orbido nicht und entferne keine Quarantäne. Erkläre mir danach den ersten Start (Dennoch öffnen) laut README.
+```
+
+
+## Manuell installieren
 
 1. Die DMG-Datei doppelklicken.
 2. „Orbido“ in den Ordner „Programme“ ziehen.
